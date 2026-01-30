@@ -1,0 +1,16 @@
+{
+  "id": "harmony",
+  "name": "Harmony Theme",
+  "version": "0.2.0",
+  "steeplVersion": ">=0.1.0",
+  "author": "Harmony Team",
+  "description": "A complete atomic design system with elegant typography, warm color palette, and comprehensive component library including atoms, molecules, and organisms.",
+  "previewImage": "preview.png",
+  "components": {
+    "atoms": 18,
+    "molecules": 20,
+    "organisms": 11,
+    "blocks": 0,
+    "hasLayout": true
+  }
+}
